@@ -20,9 +20,9 @@ header a:hover,footer a:hover{text-decoration:underline}
 .name svg{width:28px;height:28px}
 nav{display:flex;flex-wrap:wrap;gap:0 22px}
 footer{border-top:1px solid var(--line);padding-block:16px;color:var(--soft);font-size:15px}
-.intro{padding-block:clamp(32px,6vw,76px) clamp(36px,6vw,80px)}
-.intro h1{font-size:clamp(36px,5.4vw,56px);max-width:15em}
-.intro p{margin:18px 0 0;font-size:19px;color:var(--soft);max-width:34em}
+.intro{padding-block:clamp(28px,4vw,48px)}
+.intro h1{font-size:clamp(21px,2.4vw,25px);line-height:1.3;letter-spacing:-.005em}
+.intro p{margin:6px 0 0;font-size:17px;color:var(--soft);max-width:34em}
 .feature{background:var(--coral);color:#2a1e1a;overflow:hidden}
 .feature .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:24px}
 .feature h1,.feature h2{font-size:clamp(44px,7vw,76px)}
