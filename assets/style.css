@@ -5,7 +5,7 @@
   --bg:light-dark(#fff8f0,#1a1514);--ink:light-dark(#2a1e1a,#fff1e4);--soft:light-dark(#6d5b52,#c3b2a7);--line:light-dark(#2a1e1a24,#fff1e429);
   --coral:light-dark(#fb8568,#e8694f);--link:light-dark(#a83a22,#ff9a80)}
 *{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:88px}
 body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:17px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
 main{flex:1;display:flex;flex-direction:column}
 a{color:var(--link);text-underline-offset:3px}
@@ -13,7 +13,7 @@ a:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:4
 h1,h2{line-height:1.08;font-weight:600;letter-spacing:-.015em;margin:0;text-wrap:balance}
 .wrap{width:100%;max-width:1120px;margin-inline:auto;padding-inline:clamp(20px,5vw,48px)}
 header .wrap,footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px}
-header{padding-block:14px}
+header{position:sticky;top:0;z-index:1;padding-block:10px;background:var(--bg);border-bottom:1px solid var(--line)}
 header a,footer a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 header a:hover,footer a:hover{text-decoration:underline}
 .name{font-weight:600;gap:11px;font-size:18px}
@@ -42,3 +42,6 @@ footer{border-top:1px solid var(--line);padding-block:16px;color:var(--soft);fon
 .doc p,.doc ul{margin:0 0 14px}.doc ul{padding-left:22px}.doc li{margin-bottom:8px}
 .doc a{overflow-wrap:anywhere}
 @media(max-width:720px){.feature .wrap{grid-template-columns:minmax(0,1fr);gap:0}.feature .text{padding-bottom:0}.hair{margin-block:-6% 9%}.facts{grid-template-columns:minmax(0,1fr)}}
+/* One row on a phone, so the fixed header stays low. */
+@media(max-width:480px){header .wrap{flex-wrap:nowrap;gap:12px}header nav{flex-wrap:nowrap;gap:16px}header a{font-size:16px;white-space:nowrap}.name{gap:9px}.name svg{flex:none}}
+@media(max-width:350px){.name svg{display:none}}
