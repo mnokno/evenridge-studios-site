@@ -44,4 +44,6 @@ footer{border-top:1px solid var(--line);padding-block:16px;color:var(--soft);fon
 @media(max-width:720px){.feature .wrap{grid-template-columns:minmax(0,1fr);gap:0}.feature .text{padding-bottom:0}.hair{margin-block:-6% 9%}.facts{grid-template-columns:minmax(0,1fr)}}
 /* One row on a phone, so the fixed header stays low. */
 @media(max-width:480px){header .wrap{flex-wrap:nowrap;gap:12px}header nav{flex-wrap:nowrap;gap:16px}header a{font-size:16px;white-space:nowrap}.name{gap:9px}.name svg{flex:none}}
-@media(max-width:350px){.name svg{display:none}}
+@media(max-width:400px){header .wrap{gap:14px}header nav{gap:14px}header a{font-size:15px}.name{gap:8px}.name svg{width:24px;height:24px}}
+@media(max-width:365px){.name svg{display:none}}
+@media(max-width:335px){header a{font-size:14px}}
